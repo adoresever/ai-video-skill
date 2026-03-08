@@ -1,0 +1,54 @@
+[
+  {
+    "scene_type": "TitleScene",
+    "narration": "大家好，这里是本周AI行业速报，三大重磅事件一次看完。",
+    "props": {
+      "text": "本周AI行业速报",
+      "subtitle": "三大重磅事件",
+      "variant": "bold",
+      "animation": "fade_zoom"
+    }
+  },
+  {
+    "scene_type": "TypewriterText",
+    "narration": "DeepSeek R2正式发布，多项基准测试性能超越GPT-5，引发行业广泛关注。",
+    "props": {
+      "text": "🚀 DeepSeek R2 发布\n性能超越 GPT-5",
+      "font_size": "3xl",
+      "font_weight": "bold",
+      "text_color": "#00D9FF",
+      "position": "center"
+    }
+  },
+  {
+    "scene_type": "TypewriterText",
+    "narration": "国产AI芯片昇腾910C正式量产，国产替代进程再提速。",
+    "props": {
+      "text": "🔥 昇腾910C 量产\n国产替代提速",
+      "font_size": "3xl",
+      "font_weight": "bold",
+      "text_color": "#FFB800",
+      "position": "center"
+    }
+  },
+  {
+    "scene_type": "Counter",
+    "narration": "波士顿动力最新机器人视频单周播放量突破一千万，具身机器人话题持续爆发。",
+    "props": {
+      "start_value": 0,
+      "end_value": 10000000,
+      "suffix": "次播放",
+      "animation": "count_up"
+    }
+  },
+  {
+    "scene_type": "TitleScene",
+    "narration": "以上就是本周AI速报，觉得有用请点赞关注，我们下周再见。",
+    "props": {
+      "text": "下周见 👋",
+      "subtitle": "由 AI Agent 自动生成",
+      "variant": "minimal",
+      "animation": "slide_up"
+    }
+  }
+]
